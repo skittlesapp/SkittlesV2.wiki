@@ -56,11 +56,12 @@ Proof of meetings:
 ### 1) Sprint Planning Meeting:
 21 October 2019
 
-*
-*
-*
-*
-*
+* Create New Taiga project since teams have been split
+* Correct diagrams (especially component diagram)
+* Join the apps
+* Coveralls/code coverage
+* App should be able to pull data from the database
+* Work on the user stories
 
 ### 2) Daily Scrum Meeting: Refer to WhatsApp Sprint 4 chat.txt
 ### 3) Backlog Refinement Meeting: Refer to taiga timeline.
