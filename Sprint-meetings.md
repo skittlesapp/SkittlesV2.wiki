@@ -47,7 +47,7 @@ Proof of meetings:
 ### 2) Daily Scrum Meeting: Refer to WhatsApp Sprint 3 chat.txt
 ### 3) Backlog Refinement Meeting: Refer to taiga timeline.
 ### 4) Sprint Retrospective meeting: Took place 15 October 2019 with the marker.
-* The marker told us that they were not happy about seeing different hosts present the app.
+* The marker told us that they were not happy about seeing different hosts present the app. Everything needs to be in one device.
 
 # Sprint 4:
 
